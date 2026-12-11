@@ -37,23 +37,4 @@ This workbook develops a historical and forecast financial model for Laurus Labs
 - Comparable-company / P/E multiple valuation
 - Sensitivity analysis framework
 
-## Files
 
-- `Laurus_Labs_Financial_Model_Presentation.xlsx` — formatted copy of the original workbook. The formatting changes are presentation-only; formulas and source inputs have been retained.
-- `README.md` — project guide.
-
-## Important review notes
-
-This is an educational project, not investment research or a recommendation. Forecasts, market data, peer multiples, assumptions and valuation outputs are those contained in the submitted workbook and have not been independently validated against current company filings or live market data.
-
-A formula recalculation check was performed using LibreOffice. No conventional spreadsheet formula errors (`#REF!`, `#VALUE!`, etc.) appeared in the recalculated workbook. However, 25 cells in the FCFF sensitivity table use Excel `TABLE()` what-if formulas; LibreOffice did not calculate those cells. Open the workbook in Microsoft Excel and check the data table there before relying on its sensitivity results.
-
-The model's displayed DCF and relative-valuation outputs should be independently reviewed before presenting them as investment conclusions. In particular, verify the valuation date, share price, WACC, terminal growth assumptions, peer set, forecast drivers and all source data.
-
-## Suggested GitHub repository description
-
-Educational Laurus Labs financial model covering integrated statements, revenue forecasting, WACC, FCFF DCF and peer-multiple valuation.
-
-## Suggested topics
-
-`financial-modelling` `valuation` `equity-research` `excel` `dcf` `fcff` `wacc` `pharma`
